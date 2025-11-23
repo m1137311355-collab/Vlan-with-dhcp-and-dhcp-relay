@@ -1,0 +1,36 @@
+R1 # ( vlan with dhcp/dhcp relay 251122 1-v1 ) 
+-----------------------------------------------------
+
+en
+conf t
+host R-1
+
+enable secret cisco
+service password-encryption
+
+int e0/1
+	no sh 
+
+int e0/1.10
+	encap dot1q 10
+	ip add 192.168.10.1 255.255.255.0
+	ip helper-address 172.31.1.2
+	
+int e0/1.20
+	encap dot1q 20
+	ip add 192.168.20.1 255.255.255.0
+	ip helper-address 172.31.1.2
+
+
+int e1/1
+	ip add 172.31.1.1 255.255.255.0
+	ip ospf 1 a 0
+	no sh
+
+
+router ospf 1 
+	net 192.168.0.0 0.0.255 a 0
+	net 172.31.1.0 0.0.0.255 a 0
+
+
+wr 

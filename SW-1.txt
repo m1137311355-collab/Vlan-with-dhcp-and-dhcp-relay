@@ -1,0 +1,43 @@
+sw-1 # 
+-----------------------
+
+conf t
+
+host sw-1
+
+enable secret cisco
+service password-encryption
+
+
+int ra g1/0-1
+	sw mode access
+	sw access vlan 10
+
+int vlan 10
+	desc IT 
+	no sh 
+
+vlan 10
+	name IT 
+
+int ra g2/0-1
+	sw mode access
+	sw access vlan 20
+
+int vlan 20
+	desc HR
+	no sh 
+
+vlan 20
+	name HR 
+
+int g0/0
+	sw trunk encap dot1
+	sw mode trunk 
+	
+
+
+
+wr
+
+

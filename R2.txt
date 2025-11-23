@@ -1,0 +1,33 @@
+R-2#  ( vlan with dhcp/dhcp relay 251122 1-v1 ) 
+-------------------------------------------------------
+
+
+en
+conf 
+host R-2
+
+enable secret cisco
+service password-encryption
+
+
+int g0/3
+	ip add 172.31.1.2 255.255.255.0
+	ip ospf 1 a 0
+	no sh 
+	
+	
+ip dhcp excluded-address 192.168.10.1 192.168.10.50
+ip dhcp excluded-address 192.168.20.1 192.168.20.50
+
+ip dhcp pool IT 
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+ dns-server 192.168.10.1
+ 
+
+ip dhcp pool HR 
+ network 192.168.20.0 255.255.255.0
+ default-router 192.168.20.1
+ dns-server 192.168.20.1
+
+wr

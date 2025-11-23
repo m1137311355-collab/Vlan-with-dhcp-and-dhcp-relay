@@ -1,0 +1,829 @@
+annotations:
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 172.31.1.0/24
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 240.0
+    y1: 200.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 1/24
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 200.0
+    y1: 120.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: .2/24
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 360.0
+    y1: 120.0
+    z_index: 2
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 'vlan 10 : 192.168.10.0/24'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -80.0
+    y1: 200.0
+    z_index: 3
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 'vlan 20 : 192.168.20.0/24'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -80.0
+    y1: 240.0
+    z_index: 3
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: vlan 10 - pc-1 & oc-2
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -80.0
+    y1: 0.0
+    z_index: 4
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: vlan 20 - pc-3 & pc-4
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -80.0
+    y1: 40.0
+    z_index: 4
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 'R2- DHCP server '
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 240.0
+    y1: 80.0
+    z_index: 5
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: R1 -DHCP Relay
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 240.0
+    y1: 40.0
+    z_index: 6
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 3614 bytes\n\
+          !\n! Last configuration change at 00:46:07 UTC Sun Nov 23 2025\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nservice password-encryption\n!\nhostname R1\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\n!\n!\n!\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\nip cef\nlogin on-success log\nno ipv6 cef\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\ncrypto pki trustpoint TP-self-signed-131184651\n\
+          \ enrollment selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-131184651\n\
+          \ revocation-check none\n rsakeypair TP-self-signed-131184651\n hash sha512\n\
+          !\n!\ncrypto pki certificate chain TP-self-signed-131184651\n certificate\
+          \ self-signed 01\n  3082032E 30820216 A0030201 02020101 300D0609 2A864886\
+          \ F70D0101 0D050030\n  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967\
+          \ 6E65642D 43657274\n  69666963 6174652D 31333131 38343635 31301E17 0D323531\
+          \ 31323330 30333930\n  365A170D 33353131 32333030 33393036 5A303031 2E302C06\
+          \ 03550403 0C25494F\n  532D5365 6C662D53 69676E65 642D4365 72746966 69636174\
+          \ 652D3133 31313834\n  36353130 82012230 0D06092A 864886F7 0D010101 05000382\
+          \ 010F0030 82010A02\n  82010100 C6B2DCC2 206DA3C0 98725C6E C2AD0BD7 530BB569\
+          \ E9C0E20F 78A98586\n  6F2E82F9 165BB825 58E3183B DD08FE04 EAFBB4CB 32BEDD15\
+          \ 9E2145B8 44650745\n  C89C99C3 1D0FB44D FE4BB6DB 2AB63C95 988D88BC 5B54DC4C\
+          \ 09B888A0 A6A58757\n  596E7E60 E328E286 854EF9FB 1C48DA78 F29C30B6 4E88284C\
+          \ 58D26ADA 38806779\n  65C3231F E4800265 0EA70276 E63CC1E4 9DD41274 EC018EA3\
+          \ 51CDEC8D 03E33481\n  D991D54E 75D94DB2 36CD83A2 9D59699C C5A479E5 62D4BCCA\
+          \ 23395FDE 7A152AF4\n  ACAA14F7 51355020 733956A3 7AAE9785 FFAEC2CA 300ADD6E\
+          \ 4431F107 E7541563\n  336142E6 33F2307A 8E18DD59 AA909426 F61A2755 AAB2F437\
+          \ 3721E154 6905EE99\n  9A6C4289 02030100 01A35330 51301D06 03551D0E 04160414\
+          \ 55124BAC 69A753A0\n  6E5C5680 13482456 B120A7EA 301F0603 551D2304 18301680\
+          \ 1455124B AC69A753\n  A06E5C56 80134824 56B120A7 EA300F06 03551D13 0101FF04\
+          \ 05300301 01FF300D\n  06092A86 4886F70D 01010D05 00038201 01008246 322D5214\
+          \ 2399E425 05C0E467\n  A5ECAEAB 0EBF19A6 2FEFF98A E3141576 8EA4F0DD 0D752471\
+          \ 7D2BB2B4 9CF14844\n  5CB370BE 4B132A8A 3A3F1184 8C604F46 26F42383 837D4F82\
+          \ 73948BB7 DFE89523\n  773F3DEC 56504371 12B9E2B4 F89238F7 ECE225F4 DC63D5D2\
+          \ 08FCF226 25FFB06A\n  444E0408 68B866D2 BC76449B BF79DC37 A77FFDD2 3A5FE809\
+          \ 6579BAD9 85733CB0\n  36134685 7BF0E117 75978860 A4B4BFCE 815F4D67 D493497F\
+          \ 7F847D34 928039C8\n  91F15C3D B4DCD689 E487C79F 9A602696 B19C9231 26FF5B8C\
+          \ FC20C113 49E4E55B\n  71C9E13E 344FDDE6 FCF45040 1BDF9367 580430C9 E6F531BC\
+          \ 60A7023F 0C9768A6\n  10E23DA7 3F9E949D 02B30B97 144B2D9C 0ACD\n  \tquit\n\
+          !\n!\nmemory free low-watermark processor 80093\n!\n!\nspanning-tree mode\
+          \ rapid-pvst\n!\nenable secret 9 $9$LPFZJ3JUKtY01E$KpSCpwN72Rt4su0DIA6vFJmesFmVkBfk/imysRgGunI\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface\
+          \ Ethernet0/0\n no ip address\n shutdown\n!\ninterface Ethernet0/0.10\n\
+          !\ninterface Ethernet0/1\n no ip address\n!\ninterface Ethernet0/1.10\n\
+          \ encapsulation dot1Q 10\n ip address 192.168.10.1 255.255.255.0\n ip helper-address\
+          \ 172.31.1.2\n!\ninterface Ethernet0/1.20\n encapsulation dot1Q 20\n ip\
+          \ address 192.168.20.1 255.255.255.0\n ip helper-address 172.31.1.2\n!\n\
+          interface Ethernet0/2\n no ip address\n shutdown\n!\ninterface Ethernet0/3\n\
+          \ ip address 172.31.1.1 255.255.255.0\n ip ospf 1 area 0\n!\nrouter ospf\
+          \ 1\n network 172.31.1.0 0.0.0.255 area 0\n network 192.168.0.0 0.0.255.255\
+          \ area 0\n!\nip forward-protocol nd\n!\n!\nip http server\nip http secure-server\n\
+          ip ssh bulk-mode 131072\nno logging btrace\n!\n!\n!\ncontrol-plane\n!\n\
+          !\n!\nline con 0\n exec-timeout 0 0\n logging synchronous\nline aux 0\n\
+          line vty 0 4\n exec-timeout 0 0\n login\n transport input ssh\n!\n!\n!\n\
+          !\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: R1
+    node_definition: iol-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: 160
+    y: 160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3442 bytes
+          !
+          ! Last configuration change at 00:46:04 UTC Sun Nov 23 2025
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          service password-encryption
+          service compress-config
+          !
+          hostname sw-1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          enable secret 5 $1$114I$Yo3vRviDQUmpFYIYb7fcB.
+          !
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          no ip routing
+          !
+          !
+          !
+          no ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           switchport trunk encapsulation dot1q
+           switchport mode trunk
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           negotiation auto
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface GigabitEthernet1/0
+           switchport access vlan 10
+           switchport mode access
+           negotiation auto
+          !
+          interface GigabitEthernet1/1
+           switchport access vlan 10
+           switchport mode access
+           negotiation auto
+          !
+          interface GigabitEthernet1/2
+           negotiation auto
+          !
+          interface GigabitEthernet1/3
+           negotiation auto
+          !
+          interface GigabitEthernet2/0
+           switchport access vlan 20
+           switchport mode access
+           negotiation auto
+          !
+          interface GigabitEthernet2/1
+           switchport access vlan 20
+           switchport mode access
+           negotiation auto
+          !
+          interface Vlan10
+           description IT
+           ip address dhcp
+           no ip route-cache
+          !
+          interface Vlan20
+           description HR
+           ip address dhcp
+           no ip route-cache
+          !
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          !
+          !
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: SW-1
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: -120
+    y: 160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet1/0
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet1/1
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet1/2
+        mac_address: null
+        slot: 6
+        type: physical
+      - id: i8
+        label: GigabitEthernet1/3
+        mac_address: null
+        slot: 7
+        type: physical
+      - id: i9
+        label: GigabitEthernet2/0
+        mac_address: null
+        slot: 8
+        type: physical
+      - id: i10
+        label: GigabitEthernet2/1
+        mac_address: null
+        slot: 9
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname pc-1
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+
+          sudo udhcpc -i eth0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: PC-1
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -200
+    y: 0
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname pc-2
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+
+          sudo udhcpc -i eth0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: PC-2
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -320
+    y: 80
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname pc-3
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+
+          sudo udhcpc -i eth0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: PC-3
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -320
+    y: 200
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname pc-4
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+
+          sudo udhcpc -i eth0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: PC-4
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -200
+    y: 280
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3463 bytes
+          !
+          ! Last configuration change at 00:46:03 UTC Sun Nov 23 2025
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          service password-encryption
+          !
+          hostname R2
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          enable secret 9 $9$dxlz3HN7mUFK29$17I6ODpDaflmB7zXVc6xdygOv0nZc9teXY5tsayXZLU
+          !
+          no aaa new-model
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip dhcp excluded-address 192.168.10.1 192.168.10.50
+          ip dhcp excluded-address 192.168.20.1 192.168.20.50
+          !
+          ip dhcp pool IT
+           network 192.168.10.0 255.255.255.0
+           default-router 192.168.10.1
+           dns-server 172.31.1.2
+           domain-name xyz.com
+          !
+          ip dhcp pool HR
+           network 192.168.20.0 255.255.255.0
+           domain-name xyz.com
+           dns-server 172.31.1.2
+           default-router 192.168.20.1
+          !
+          !
+          !
+          ip cef
+          no ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           ip address 172.31.1.2 255.255.255.0
+           ip ospf 1 area 0
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          router ospf 1
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login
+           transport input none
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: R2
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 440
+    y: 160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+links:
+  - id: l0
+    n1: n1
+    n2: n0
+    i1: i1
+    i2: i2
+    conditioning: {}
+    label: iosvl2-0-GigabitEthernet0/0<->iol-0-Ethernet0/1
+  - id: l1
+    n1: n2
+    n2: n1
+    i1: i0
+    i2: i5
+    conditioning: {}
+    label: desktop-0-eth0<->iosvl2-0-GigabitEthernet1/0
+  - id: l2
+    n1: n3
+    n2: n1
+    i1: i0
+    i2: i6
+    conditioning: {}
+    label: desktop-1-eth0<->iosvl2-0-GigabitEthernet1/1
+  - id: l3
+    n1: n4
+    n2: n1
+    i1: i0
+    i2: i9
+    conditioning: {}
+    label: desktop-2-eth0<->iosvl2-0-GigabitEthernet2/0
+  - id: l4
+    n1: n5
+    n2: n1
+    i1: i0
+    i2: i10
+    conditioning: {}
+    label: desktop-3-eth0<->iosvl2-0-GigabitEthernet2/1
+  - id: l5
+    n1: n0
+    n2: n6
+    i1: i4
+    i2: i4
+    conditioning: {}
+    label: R1-Ethernet0/3<->iosv-0-GigabitEthernet0/3
+lab:
+  description: |-
+    vlan 10 - pc1 , 2
+    vlan 20 - pc 3, 4
+  notes: ''
+  title: vlan with dhcp/dhcp relay 251122 1-v1
+  version: 0.3.0
